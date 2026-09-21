@@ -31,7 +31,7 @@ O software consiste em uma animação 3D interativa desenvolvida na engine Alice
 ---
 
 ## 3) Link para o Arquivo do projeto do Alice
-[Clique aqui para acessar o arquivo do projeto (.a3p)](https://drive.google.com/file/d/130x5U2nMqJ5wrdfP2pP-vP1Ud0_nrsP5/view?usp=drive_link)
+[Clique aqui para acessar o arquivo do projeto (.a3p)](https://drive.google.com/file/d/1yHg1MvbFrgQY5D7RDAUVQe6fFXxy0SK5/view?usp=drivesdk)
 
 ## 4) Link para o vídeo com a explicação
 [Clique aqui para assistir ao vídeo explicativo](https://drive.google.com/file/d/1CAvkjvBqlxUhiAsBqiWXn4CSAt-yvATP/view?usp=sharing)
